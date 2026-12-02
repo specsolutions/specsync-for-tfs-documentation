@@ -64,7 +64,7 @@ If you experience that some changes are not synchronized without using `--force`
 When the push command is invoked with the `--verbose` (`-v`) [command line option](../../reference/command-line-reference/README.md#common-command-line-options), SpecSync displays the reason of the change detection decision for each local test case. For example, when running with `--force` the output might look like this:
 
 ```text
-  Add two simple numbers; Features\Addition.feature => #748322
+Add two simple numbers; Features\Addition.feature => #748322
 # Force update: The remote Test Case was not changed, and the local test case was not changed
   Test Case #748322 up-to-date.
 ```
