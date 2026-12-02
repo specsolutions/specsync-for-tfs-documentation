@@ -21,7 +21,7 @@ The following table contains the usable conflict resolution methods.
 | `skipWithWarning` | Skips the conflicting test and reports a warning (no changes made). |
 | `skip` | Skips the conflicting test without a warning (no changes made). |
 
-With the `--force` [command line option](../../reference/command-line-reference/README.md), the changes can be overridden independently of the configured method. To apply a forced override for a single test, the `--force` option can be used together with the `--filter` option, e.g. `--force --filter "@tc:1234"`.
+With the `--force` [command line option](../../reference/command-line-reference/README.md), the changes can be overridden independently of the configured method. To apply a forced override for a single test, the `--force` option can be used together with the `--filter` option, e.g. `--force --filter "@tc:1234"`. For details about the change detection and the behavior of the `--force` option, see [How SpecSync detects changes](../push-features/pushing-scenario-changes-to-test-cases.md#change-detection).
 
 {% hint style="info" %}
 Choosing for the `error` method can be also used to get notified about conflicting changes on the server.

@@ -310,3 +310,11 @@ The configuration below shows an example where the warning might be shown. Addin
 
 **Solution 2:** If the link type was set to "Tests" in the `synchronization/links` section, you can also simply remove the link type from the configuration, so that SpecSync will automatically choose the appropriate link type for Test Cases and requirements. The "Tests" link type is anyway the default for Test Cases.
 
+
+### Test Cases are updated in every push when the `--force` option is used <a href="force-update-every-push" id="force-update-every-push"></a>
+
+In rare cases a Test Case that is seemingly up-to-date with the local test case is updated by every push invoked with the `--force` option.
+
+Cause: Azure DevOps might transform the values of some fields when they are saved, so the saved field value is not exactly the same as the one SpecSync has set. SpecSync can compensate for most of these transformations, but in rare cases the field-level comparison may detect a difference that is not a real change. Without the `--force` option, the hash-based change detection of SpecSync prevents these unnecessary updates. See [How SpecSync detects changes](../features/push-features/pushing-scenario-changes-to-test-cases.md#change-detection) for details.
+
+**Solution:** Do not use the `--force` option for regular synchronization. It is only needed once in the special cases indicated by the documentation (e.g. after changing the automation `condition` setting). If you have used `--force` because some changes were not synchronized otherwise, please [contact support](specsync-support.md) so that we can help diagnosing the problem.

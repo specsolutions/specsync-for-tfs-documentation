@@ -14,7 +14,7 @@ In addition the the options listed here, all [common command line options](./#co
 | `--filter` | A [local test case condition](../../features/general-features/local-test-case-conditions.md) of scenarios that should be included in the current synchronization \(e.g. `@current_sprint and @done`\). See [Filters and scopes](../../important-concepts/filters-and-scopes.md) for details. | not filtered by tags |
 | `--sourceFileFilter` | An expression of source file [glob patterns](https://speclink.me/specsync-glob) that should be included in the current synchronization (e.g. `Folder1/**/*.feature`). See [Filters and scopes](../../important-concepts/filters-and-scopes.md) for details. | not filtered by feature files |
 | `--linkOnly` | If specified, the command will link new scenarios to new Test Cases only and the existing Test Cases will not be updated. | false |
-| `--force` | If specified, SpecSync update test cases even if there is no local change and the test case was not modified remotely. | false |
+| `--force` | If specified, SpecSync checks and updates the Test Cases field by field even if no change was detected in the local test case or in the remote Test Case. Test Cases that have no field-level differences remain up-to-date. Only needed in the special cases that are indicated in the documentation (e.g. after changing the automation `condition` setting); not intended for regular usage. See [How SpecSync detects changes](../../features/push-features/pushing-scenario-changes-to-test-cases.md#change-detection) for details. | false |
 
 ## Examples
 

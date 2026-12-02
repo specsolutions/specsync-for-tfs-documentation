@@ -32,6 +32,47 @@ You can perform the push operation with the `--linkOnly` flag so that it only li
 SpecSync operations, including the push command supports "dry-run" mode using the `--dryRun` command line option. In dry-run mode, no change is made neither to Azure DevOps nor to the feature files, so you can test the impact of an operation without making an actual change.
 {% endhint %}
 
+## How SpecSync detects changes <a href="change-detection" id="change-detection"></a>
+
+To decide whether a linked Test Case has to be updated, SpecSync uses a hash-based change detection. Whenever SpecSync saves a Test Case, it calculates a hash value of the local test case (e.g. the scenario) and stores it with the Test Case in Azure DevOps. On the next push, SpecSync calculates the hash of the local test case again and compares it with the stored hash. The main flow of the decision is the following:
+
+* If the hash values match and the last change of the Test Case was made by SpecSync, the Test Case is considered to be **up-to-date** and no further checks are needed.
+* If the hash values differ (the local test case has changed) or the Test Case has been modified in Azure DevOps since the last synchronization, SpecSync continues with the update. During the update SpecSync compares the individual Test Case fields with the values calculated from the local test case and only modifies the fields that are different. If none of the fields are different, the Test Case remains up-to-date.
+
+The actual up-to-date check is a bit more complex than this, because SpecSync also performs additional checks to handle special situations (e.g. when the local test case has been reverted to an earlier version), but the main principle is the same.
+
+### What changes are considered
+
+Only the local test cases that are within the [local feature set](../../important-concepts/how-to-define-the-local-feature-set-to-be-synchronized.md) (configured with the `condition`, `folder` and `sourceFiles` settings of the `local` configuration section) and that are not excluded with the `--filter` or `--sourceFileFilter` [command line options](../../reference/command-line-reference/push-command.md) are processed. See [Filters and scopes](../../important-concepts/filters-and-scopes.md) for details.
+
+For a single Test Case, SpecSync only considers the fields that are managed by SpecSync, i.e. the fields listed in the [Test Case fields updated by the push command](#test-case-fields-updated-by-the-push-command) section, the fields configured with the [Update Test Case fields](update-test-case-fields.md) feature (`synchronization/fieldUpdates`) and the fields controlled by other synchronization settings (e.g. the automation fields when [Mark Test Cases as Automated](mark-test-cases-as-automated.md) is enabled). If a Test Case field that is not managed by SpecSync is changed (e.g. the description, when it is not configured with `fieldUpdates`), the Test Case is still considered to be up-to-date.
+
+### Forcing the update with `--force`
+
+The `--force` option of the [push command](../../reference/command-line-reference/push-command.md) overrides the hash-based decision and makes SpecSync perform the field-level comparison for all Test Cases in scope, even if no change was detected. Since the field-level comparison is still in place, the Test Cases that have no field-level differences remain up-to-date even with `--force`.
+
+The `--force` option is not needed for the regular usage of SpecSync. There are a few configuration changes that SpecSync cannot detect automatically (e.g. changing the `condition` setting of the [automation configuration](../../reference/configuration/configuration-synchronization/configuration-synchronization-automation.md)). In these cases, the documentation of the setting indicates that the push command has to be invoked **once** with the `--force` option to apply the change to the existing Test Cases.
+
+{% hint style="warning" %}
+Using the `--force` option by default (e.g. in a pipeline) is not recommended. Azure DevOps might transform the values of some fields when they are saved (e.g. the Test Case steps are stored as HTML that is slightly reformatted by Azure DevOps). SpecSync can compensate for most of these transformations, but in rare cases the field-level comparison may detect a difference that is not a real change. Without `--force`, the hash-based change detection prevents unnecessary updates, but with `--force` such Test Cases might be updated in every synchronization.
+
+If you experience that some changes are not synchronized without using `--force`, please [contact support](../../contact/specsync-support.md) instead.
+{% endhint %}
+
+### Checking the change detection result
+
+When the push command is invoked with the `--verbose` (`-v`) [command line option](../../reference/command-line-reference/README.md#common-command-line-options), SpecSync displays the reason of the change detection decision for each local test case. For example, when running with `--force` the output might look like this:
+
+```text
+  Add two simple numbers; Features\Addition.feature => #748322
+# Force update: The remote Test Case was not changed, and the local test case was not changed
+  Test Case #748322 up-to-date.
+```
+
+This means that based on the hash no change was detected on either side, but the update was forced. As the Test Case finally remained up-to-date, all the fields managed by SpecSync were equal to the values calculated from the scenario.
+
+If you suspect an issue with the change detection, please [contact support](../../contact/specsync-support.md). The support team can help you to diagnose the problem with additional diagnostic tools.
+
 ## Test Case fields updated by the push command
 
 The push command updates certain fields of the linked Azure DevOps Test Case to represent the scenario changes as the following table shows.
