@@ -5,7 +5,7 @@ This configuration section specifies how the fields of the Test Case that are no
 Read more about updating Test Case fields in the [Update Test Case fields](../../../features/push-features/update-test-case-fields.md) feature description.
 
 {% hint style="info" %}
-For updating custom fields or non-default Test Case fields requires an [Enterprise license](../../licensing.md). For a list of fields that can be updated with Free or Standard license, please check the [Default Test Case fields](#default-test-case-fields) list below.
+For updating custom fields or non-default Test Case fields requires an [Enterprise license](../../../licensing.md). For a list of fields that can be updated with Free or Standard license, please check the [Default Test Case fields](#default-test-case-fields) list below.
 {% endhint %}
 
 
@@ -103,7 +103,7 @@ For synchronization of non-Gherkin file sources, you can also use the following 
 
 ### Requirement synchronization placeholders
 
-The following placeholders can be used in field updates for [requirement synchronization](../../../features/push-features/synchronize-requirements.md):
+The following placeholders can be used in field updates for [requirement synchronization](../../../features/push-features/customization-requirement-synchronization.md):
 
 | Placeholder                       | Description                                                                                     |
 | --------------------------------- | ----------------------------------------------------------------------------------------------- |
@@ -134,7 +134,7 @@ The following value loaders are supported:
 
 ## Default Test Case fields <a href="default-test-case-fields" id="default-test-case-fields"></a>
 
-The following Test Case fields can be updated with Free or Standard license. For updating other fields an [Enterprise license](../../licensing.md) is required.
+The following Test Case fields can be updated with Free or Standard license. For updating other fields an [Enterprise license](../../../licensing.md) is required.
 
 * Assigned To (`System.AssignedTo`)
 * State (`System.State`)

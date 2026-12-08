@@ -35,6 +35,49 @@ The license key can be specified in the following ways:
 
 You can convert an existing license file to a license key using the `specsync upgrade` command, or you can request your license key by contacting [support](contact/specsync-support.md). The license files issued after 12th December 2025 also contain the license key (open the file in a text editor).
 
+## License expiration
+
+SpecSync displays the expiration date of the license and the support code at the beginning of every command. You can also check them, together with the license ID, with the `specsync info` command.
+
+* **30 days before the expiration date**, SpecSync displays a warning that the license is expiring soon.
+* **In the first 5 days after the expiration date (grace period)**, SpecSync can still be used, but it displays an error that the license has expired.
+* **After the grace period**, SpecSync stops working with the expired license.
+
+If the renewal of your license is delayed, you can use the [temporary license extension](#temporary-license-extension) to continue using SpecSync for 30 days after the expiration date.
+
+### Temporary license extension
+
+{% hint style="warning" %}
+This feature is available with SpecSync v5.7 or above.
+{% endhint %}
+
+The temporary license extension allows you to use an expired Standard or Enterprise license for 30 days after its expiration date, while the renewal of the license is pending. It does not require any action from Spec Solutions, but you have to accept the temporary license extension terms for the specific license.
+
+To use the temporary license extension, set the `toolSettings/acceptTemporaryExtensionTermsFor` setting in the [configuration file](reference/configuration/configuration-toolsettings.md) or in the [user-specific configuration file](features/general-features/hierarchical-configuration-files.md#user-specific-configuration-files) to the license ID of the expired license. The setting can also be loaded from an environment variable using the `{env:ENV_VAR}` syntax.
+
+```javascript
+{
+  ...
+  "toolSettings": {
+    "acceptTemporaryExtensionTermsFor": "01234567-89ab-cdef-0123-456789abcdef"
+  },
+  ...
+}
+```
+
+The license ID is displayed in the output of the `specsync info` command (`License ID: ...`) and in the license expired message, which also shows the exact setting to add.
+
+{% hint style="info" %}
+The license ID is different from the support code. The support code stays the same when the license is renewed, but the license ID changes, so the acceptance of the terms only applies to the specified license.
+{% endhint %}
+
+* The temporary extension period ends 30 days after the original expiration date of the license, regardless of when the setting was added. It can be used only once for a license and there is no further grace period after it.
+* While SpecSync is running in the temporary extension period, it displays a warning on every run.
+* The temporary extension is only available for Standard and Enterprise licenses.
+* Once the renewed license is configured, SpecSync displays a warning that the setting refers to a different license. You can remove the setting then.
+
+By setting `toolSettings/acceptTemporaryExtensionTermsFor`, you accept the [temporary license extension terms](#temporary-license-extension-terms) for the specified license.
+
 ## Limitations of the Free Edition
 
 * Maximum 30 scenarios can be synchronized
@@ -74,3 +117,11 @@ SpecSync for Azure DevOps uses 3rd party software libraries, please find their l
 For customers purchasing a SpecSync subscription from Spec Solutions the generic terms and conditions of the subscription can be found [here](https://content.specsolutions.eu/specsync/SpecSync-Terms-and-Conditions.pdf).
 
 Accepted price quotes, orders or invoice details might override the generic terms and conditions for commercial terms.
+
+## Temporary license extension terms
+
+The terms of the [temporary license extension](#temporary-license-extension), which you accept with the `toolSettings/acceptTemporaryExtensionTermsFor` setting, can be downloaded [here](https://content.specsolutions.eu/specsync/SpecSync-Temporary-License-Extension-Terms.pdf).
+
+## Privacy notice
+
+How SpecSync and our licensing, ordering and support services process personal data, including the information SpecSync sends for the verification of the subscription usage and the optional usage statistics, is described in the [Privacy Notice for SpecSync](https://content.specsolutions.eu/specsync/SpecSync-Privacy-Notice.pdf).

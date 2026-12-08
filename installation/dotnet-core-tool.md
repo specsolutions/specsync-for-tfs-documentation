@@ -1,10 +1,10 @@
 # Install as .NET tool
 
 {% hint style="info" %}
-This install method is available for machines with .NET SDK 6 or higher (including .NET 7, .NET 8, .NET 9, .NET 10) installed regardless of whether the BDD project uses .NET or whether it uses .NET Core. Other [installation options](./) available.
+This install method is available for machines with .NET SDK 6 or higher (including .NET 7, .NET 8, .NET 9, .NET 10, .NET 11) installed regardless of whether the BDD project uses .NET or whether it uses .NET Core. Other [installation options](./) available.
 {% endhint %}
 
-The most convenient way to use SpecSync is to install it as a .NET tool. While .NET tools require .NET 6, 7, 8, 9 SDK or .NET 10 SDK to be installed, that can be installed to any platforms, including Linux and macOS. It also supports execution in Docker containers. .NET 10 SDK can be installed from the [.NET Download](https://dotnet.microsoft.com/download) page. We recommend installing the latest .NET SDK.
+The most convenient way to use SpecSync is to install it as a .NET tool. While .NET tools require .NET 6, 7, 8, 9, 10 SDK or .NET 11 SDK to be installed, that can be installed to any platforms, including Linux and macOS. It also supports execution in Docker containers. .NET 10 SDK can be installed from the [.NET Download](https://dotnet.microsoft.com/download) page. We recommend installing the latest .NET SDK with long-term support (LTS).
 
 {% hint style="warning" %}
 The .NET 6 and .NET 7 frameworks are out of support and will [not receive security updates in the future](https://aka.ms/dotnet-core-support). SpecSync versions v6 will not run with .NET 6 and .NET 7. Please use SpecSync with .NET 8 or any of the other supported platforms.
@@ -43,6 +43,8 @@ In case there is a custom NuGet source configured in your organization that does
 
 You can specify the package source by adding the `--add-source  https://api.nuget.org/v3/index.json --ignore-failed-sources` command line options to the command. For further solutions for this problem, please check the [Troubleshooting guide](../contact/troubleshooting.md#nuget-package-not-found)
 {% endhint %}
+
+The SpecSync packages on NuGet.org are signed. See [Verify the downloaded packages](verifying-downloads.md#nuget-packages) for how to check the signature.
 
 ### Step 3: Verify installation
 

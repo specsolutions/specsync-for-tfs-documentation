@@ -17,7 +17,7 @@ In order to use SpecSync with TestNG tests, you need to enable the [`SpecSync.Pl
   },
 ```
 
-You might need to set other settings a well, as described below. You can find a complete configuration sample in the [*Sample SpecSync configuration file for synchronizing TestNG tests* section](#sample-config) below.
+You might need to set other settings a well, as described below.
 
 {% hint style="info" %}
 The TestNG Test Source_ plugin described here is an [Enterprise feature](../licensing.md).

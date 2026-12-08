@@ -4,7 +4,7 @@ The _Ignore non-supported local tags_ customization is useful when the Azure Dev
 
 The _Ignore non-supported local tags_ customization described here is an [Enterprise feature](../../licensing.md).
 
-In order to enable this customization, the `customizations/ignoreNotSupportedLocalTags` section of the configuration has to be enabled. The complete reference of the configuration settings can be found in the [customizations configuration reference](../../reference/configuration/configuration-customizations.md#ignoreNotSupportedLocalTags).
+In order to enable this customization, the `customizations/ignoreNotSupportedLocalTags` section of the configuration has to be enabled. The complete reference of the configuration settings can be found in the [customizations configuration reference](../../reference/configuration/configuration-customizations.md#ignorenotsupportedlocaltags).
 
 The following example shows a basic configuration that specifies that only the tags `manual` and `important` is supported in the Azure DevOps project.
 

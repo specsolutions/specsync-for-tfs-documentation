@@ -17,7 +17,7 @@ SpecSync pipeline tasks now fail automatically when a command fails, without rel
 
 In this documentation we first show how to add a build step to your pipeline that invokes SpecFlow and how to configure the authentication.
 
-In the last sections ([Performing synchronization (push) from build or release pipeline](synchronizing-test-cases-from-build.md#performing-synchronization-push-from-build-or-release-pipeline) and [Publishing test results from build or release pipeline](synchronizing-test-cases-from-build.md#publishing-test-results-from-build-or-release-pipeline)) we show how to configure the SpecSync step for performing `push` and `publish-test-results` commands.
+In the last sections ([Performing synchronization (push) from build or release pipeline](synchronizing-test-cases-from-build.md#performing-synchronization-push-from-build-or-release-pipeline) and [Publishing test results from build or release pipeline](synchronizing-test-cases-from-build.md#publishing-test-results-from-a-pipeline)) we show how to configure the SpecSync step for performing `push` and `publish-test-results` commands.
 
 {% hint style="info" %}
 This page demonstrates SpecSync usage on CI/CD pipelines using the Azure DevOps build and release pipeline solution. Based on this SpecSync can also be configured on other pipeline solutions (e.g. Jenkins or Bamboo).

@@ -33,7 +33,8 @@ SpecSync does not use Log4J and therefore it is not affected by the vulnerabilit
 
 SpecSync can be run using the following .NET versions as a [.NET tool](../installation/dotnet-core-tool.md):
 
-* .NET 10 (latest, recommended)
+* .NET 11 (latest)
+* .NET 10 (recommended)
 * .NET 9
 * .NET 8
 * .NET 7 — *out of support by Microsoft, not recommended*
@@ -92,10 +93,10 @@ Synchronizing scenarios from [Reqnroll](https://reqnroll.net) projects and publi
 
 ## Supported SpecFlow versions for test-suite based execution
 
-To be able to use the legacy [test-suite based execution](../features/test-result-publishing-features/support-for-azure-devops-test-plan-test-suite-based-test-execution.md) method, a special SpecFlow plugin has to be used that is specific to a particular SpecFlow version. This plugin is provided for the following SpecFlow versions.
+To be able to use the legacy [test-suite based execution](../features/test-result-publishing-features/support-for-azure-devops-test-plan-test-suite-based-test-execution.md) method, a special SpecFlow plugin has to be used that is specific to a particular SpecFlow version. This plugin was provided for the following SpecFlow versions. From SpecSync v5.7, the SpecFlow plugins are not released anymore, because SpecFlow is out of support. The last released SpecFlow v3.9 plugin (v5.6.0) is compatible with all SpecSync v5 versions. For Reqnroll projects, the [Reqnroll plugin](../installation/setup-and-configure.md#package-to-be-used-for-reqnroll) can be used.
 
 * SpecFlow v4.0 (up to SpecSync v3.4)
-* SpecFlow v3.9 (from SpecSync v3.2.6)
+* SpecFlow v3.9 (from SpecSync v3.2.6; the last released plugin version, v5.6.0, can be used with all SpecSync v5 versions)
 * SpecFlow v3.8 (up to SpecSync v3.4)
 * SpecFlow v3.7 (up to SpecSync v3.4)
 * SpecFlow v3.6 (up to SpecSync v3.4)

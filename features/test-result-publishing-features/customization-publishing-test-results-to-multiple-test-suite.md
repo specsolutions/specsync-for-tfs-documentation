@@ -9,7 +9,7 @@ The *Multi-suite publish* customization described here is an [Enterprise feature
 {% endhint %}
 
 {% hint style="warning" %}
-With SpecSync v5 or later you can use the [hierarchies feature](../features/common-synchronization-features/synchronizing-test-case-hierarchies.md) to synchronize the Test Case hierarchies using Test Suites. When selecting a hierarchy for publishing test results (for example by using the `--hierarchy` option), SpecSync will ensure that the test execution results are published to all Test Suites in the selected hierarchy.
+With SpecSync v5 or later you can use the [hierarchies feature](../common-synchronization-features/synchronizing-test-case-hierarchies.md) to synchronize the Test Case hierarchies using Test Suites. When selecting a hierarchy for publishing test results (for example by using the `--hierarchy` option), SpecSync will ensure that the test execution results are published to all Test Suites in the selected hierarchy.
 
 The *Multi-suite publish* customization remains available for backward compatibility.
 {% endhint %}

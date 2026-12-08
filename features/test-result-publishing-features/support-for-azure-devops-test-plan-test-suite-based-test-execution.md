@@ -35,9 +35,9 @@ Unfortunately this test execution method have a couple of limitations and drawba
 
 * The method can only be used for SpecFlow or Reqnroll-based .NET projects.
 * Officially (by Azure DevOps) the support is only provided for MsTest-based SpecFlow or Reqnroll projects only, but it seems to be working with NUnit and xUnit as well. SpecFlow+ Runner is not supported.
-* To be able to execute scenario outlines this way, SpecSync needs to generate a special wrapper method for the scenario outlines. This requires a SpecFlow plugin to be configured and **the special wrapper method needs to be excluded manually on every local test run**.
+* To be able to execute scenario outlines this way, SpecSync needs to generate a special wrapper method for the scenario outlines. This requires a SpecSync Reqnroll or SpecFlow plugin to be configured and **the special wrapper method needs to be excluded manually on every local test run**. (The SpecFlow plugins are not released anymore from SpecSync v5.7.)
 
-You can find more information about setting up the SpecFlow plugin in the [Setup and Configure](../../installation/setup-and-configure.md#setup-specflow-plugin) page. The section [Exclude scenario outline wrapper method](support-for-azure-devops-test-plan-test-suite-based-test-execution.md#exclude-scenario-outline-wrapper-method) contains information about how to exclude the wrapper method in local or assembly based pipeline executions.
+You can find more information about setting up the plugin in the [Setup and Configure](../../installation/setup-and-configure.md#setup-specflow-plugin) page. The section [Exclude scenario outline wrapper method](support-for-azure-devops-test-plan-test-suite-based-test-execution.md#exclude-scenario-outline-wrapper-method) contains information about how to exclude the wrapper method in local or assembly based pipeline executions.
 
 Especially because of the problem with the scenario outline wrapper methods, using this approach is not recommended. If you have questions or need help to setup this model, please [contact support](../../contact/specsync-support.md). You can also consider the SpecSync [Test result publishing features](./) that provide a more flexible solution.
 

@@ -102,17 +102,21 @@ The synchronization should run successfully and SpecSync should create Test Case
 
 In case of errors, you can retry the synchronization with an additional --verbose option that displays additional diagnostic information. If this does not help, please check the [Troubleshooting](../contact/troubleshooting.md) page or contact [SpecSync Support](../contact/specsync-support.md).
 
-## Setup SpecFlow plugin to support "Test Suite based execution with Scenario Outline wrappers" automation strategy for .NET SpecFlow or Reqnroll projects <a id="setup-specflow-plugin"></a>
+## Setup the Reqnroll or SpecFlow plugin to support "Test Suite based execution with Scenario Outline wrappers" automation strategy for .NET Reqnroll or SpecFlow projects <a id="setup-specflow-plugin"></a>
 
 SpecSync can synchronize scenarios to Azure DevOps Test Cases and publish test execution results without any additional NuGet package.
 
-There is a special way to publish test results that require you to install a SpecFlow plugin as a NuGet package. This special way, the  "Test Suite based execution with Scenario Outline wrappers" automation strategy is described in detail in the [documentation ](../important-concepts/synchronizing-automated-test-cases.md#test-suite-based-execution-with-scenario-outline-wrappers-strategy)that describes the conditions when this strategy has to be used.
+There is a special way to publish test results that require you to install a Reqnroll or SpecFlow plugin as a NuGet package. This special way, the  "Test Suite based execution with Scenario Outline wrappers" automation strategy is described in detail in the [documentation ](../features/test-result-publishing-features/support-for-azure-devops-test-plan-test-suite-based-test-execution.md)that describes the conditions when this strategy has to be used.
 
 {% hint style="info" %}
 If your project is not configured to use the  "Test Suite based execution with Scenario Outline wrappers" automation strategy, the plugin will not have any impact \(can be safely removed\).
 {% endhint %}
 
 ### Package to be used for SpecFlow
+
+{% hint style="warning" %}
+SpecFlow is out of support, so from SpecSync v5.7 the SpecFlow plugins are not released anymore. The previously released versions remain available on NuGet.org. The last one, [`SpecSync.AzureDevOps.SpecFlow.3-9`](https://www.nuget.org/packages/SpecSync.AzureDevOps.SpecFlow.3-9) v5.6.0, is compatible with all SpecSync v5 versions, so SpecFlow v3.9 projects can keep using it. We recommend migrating to Reqnroll and using the [Reqnroll plugin](#package-to-be-used-for-reqnroll).
+{% endhint %}
 
 The exact NuGet package to be installed depends on the SpecFlow version of your project. For example for SpecFlow `v2.4.*`, install [`SpecSync.AzureDevOps.SpecFlow.2-4`](https://www.nuget.org/packages/SpecSync.AzureDevOps.SpecFlow.2-4). The following table contains the supported SpecFlow versions and the related plugin packages.
 

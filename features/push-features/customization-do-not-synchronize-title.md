@@ -4,7 +4,7 @@ The _Do not synchronize title_ customization can be used if the Test Case title 
 
 The _Do not synchronize title_ customization described here is an [Enterprise feature](../../licensing.md).
 
-In order to enable this customization, the `customizations/doNotSynchronizeTitle` section of the configuration has to be enabled. The complete reference of the configuration settings can be found in the [customizations configuration reference](../../reference/configuration/configuration-customizations.md#TODO).
+In order to enable this customization, the `customizations/doNotSynchronizeTitle` section of the configuration has to be enabled. The complete reference of the configuration settings can be found in the [customizations configuration reference](../../reference/configuration/configuration-customizations.md#donotsynchronizetitle).
 
 The following example shows a basic configuration that enables this customization.
 

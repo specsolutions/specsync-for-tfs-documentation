@@ -63,7 +63,7 @@ For a special automated Test Case scenario you might need to install an addition
 
 ## Installing SpecSync .NET Console App for other development platforms
 
-The SpecSync .NET Console App can be downloaded directly as a zip file from our website. The download URLs can be found on the [Downloads](../downloads.md) page.
+The SpecSync .NET Console App can be downloaded directly as a zip file from our website. The download URLs can be found on the [Downloads](../downloads.md) page. See [Verify the downloaded packages](verifying-downloads.md#direct-download-packages) for how to check the downloaded file with its published checksum and signature.
 
 After extracting the package, the `SpecSync4AzureDevOps.exe` executable can be found in the `tools` folder.
 

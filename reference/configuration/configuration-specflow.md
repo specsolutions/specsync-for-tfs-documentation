@@ -57,7 +57,7 @@ The following example shows the available options within this section.
             test data for the iterations from the test case. Running the test cases
             through this wrapper in Azure DevOps generates a detailed report about
             each iteration, but it cannot be executed locally and also does not work
-            in from Azure DevOps pipeline build. See <a href="../../important-concepts/synchronizing-automated-test-cases.md#use-testcase-data-for-scenario-outline-examples-for-legacy-mstest-v1-projects">related section of the Synchronizing automated test cases article</a> for
+            in from Azure DevOps pipeline build. See <a href="../../features/test-result-publishing-features/support-for-azure-devops-test-plan-test-suite-based-test-execution.md#use-testcase-data-for-scenario-outline-examples-for-legacy-mstest-v1-projects">related section of the Synchronizing automated test cases article</a> for
             details.</li>
           <li><code>iterateThroughExamples</code> -- the generated wrapper method iterates
             through the examples and runs the test for each. A failure of an iteration

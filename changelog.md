@@ -8,6 +8,27 @@ The [How to upgrade to a newer version of SpecSync](important-concepts/how-to-up
 For planned features in future releases please check the [Release Model and Roadmap](roadmap.md) page.
 {% endhint %}
 
+## v5.7.0 - unreleased
+
+### Improvements
+
+* Temporary license extension: an expired Standard or Enterprise license can be used for 30 days after its expiration date while its renewal is pending, by accepting the temporary license extension terms for the license with the new `toolSettings/acceptTemporaryExtensionTermsFor` setting. The license ID is displayed by the `info` command. See [Licensing](licensing.md#temporary-license-extension) for details. (#1978)
+* SpecSync Feed: the feed has been improved so that it can show important security-related announcements securely. The info and hint messages of the feed can now be hidden with the new `toolSettings/feedMessages` setting. See [SpecSync Feed](features/general-features/specsync-feed.md) for details. (#1971)
+* Every released package contains a Software Bill of Materials (SBOM) in CycloneDX format (`specsync.cdx.json`). The Docker image also contains the SBOM of its operating system packages (`/specsync/os.cdx.json`). See [Security](contact/security.md#software-bill-of-materials-sbom) for details. (#1970)
+* The SHA-256 checksums of the direct download packages and the digest of the Docker image are published on the [Downloads](downloads.md) page, so that the downloaded files can be verified. See [Verify the downloaded packages](installation/verifying-downloads.md) for details. (#1966)
+* The direct download packages (.zip files) contain signed binaries. (#1964)
+* Disable DTD processing when loading test result files to improve security (#1958)
+* Update dependencies that have known security vulnerabilities (not effectively exploitable in SpecSync, but updated for dependency hygiene) (#1950)
+* Support for .NET 11: The [.NET tool installation](installation/dotnet-core-tool.md) now works on systems that only have .NET 11.0 SDK. (#1953)
+* The SpecFlow plugins for the "Test Suite based execution with Scenario Outline wrappers" automation strategy are not released anymore, because SpecFlow is out of support. The last released SpecFlow v3.9 plugin (v5.6.0) can be used with all SpecSync v5 versions. We recommend migrating to Reqnroll and using the [Reqnroll plugin](installation/setup-and-configure.md#package-to-be-used-for-reqnroll). (#1972)
+* Various stability and maintainability improvements (#1948, #1949, #1951, #1954, #1955, #1956, #1957, #1959, #1961, #1962, #1963, #1967, #1968, #1969, #1973, #1974, #1975, #1977, #1983)
+
+### Bug fixes
+
+* Fix: publish-test-results might report a passed test as not executed when there are multiple reruns and the last is "not executed" (#1979)
+* Fix: Error reports are sent even with `disableStats` set (#1982)
+* Fix: Micro signs (`µ`) and apostrophes (`'`) in the test case steps cause unnecessary updates when using `--force` (#1946)
+
 ## v5.6.0 - 2026/10/21
 
 ### Bug fixes
@@ -204,7 +225,7 @@ Most of the deprecated settings are automatically fixed by invoking the new `spe
   * Team Foundation Server 2017 (support ended: [January, 2022](https://learn.microsoft.com/en-us/lifecycle/products/visual-studio-team-foundation-server-2017)) (#939)
   * Team Foundation Server 2018 (support ended: [January, 2023](https://learn.microsoft.com/en-us/lifecycle/products/visual-studio-team-foundation-server-2018)) (#1283)
   * Azure DevOps Server 2019 (support ended: [April, 2024](https://learn.microsoft.com/en-us/lifecycle/products/azure-devops-server-2019)) (#1456)
-* The SpecSync command line execution support for .NET 3.1 and .NET 5 has been removed. The official support of these frameworks have been ended by Microsoft so it is not recommended to use SpecSync with these. To continue using these frameworks, please use SpecSync 3.4{%Jira%}1.3{%Jira%}. Please note that the .NET framework used for SpecSync does not have to be the same as the .NET framework of the synchronized project. (#872)
+* The SpecSync command line execution support for .NET 3.1 and .NET 5 has been removed. The official support of these frameworks have been ended by Microsoft so it is not recommended to use SpecSync with these. To continue using these frameworks, please use SpecSync 3.4. Please note that the .NET framework used for SpecSync does not have to be the same as the .NET framework of the synchronized project. (#872)
 * SpecSync v5 does not fail the Azure DevOps pipelines automatically for warnings, but registers the warning to the pipeline result instead. If you want to fail the pipelines for warnings, use the `--treatWarningsAsErrors` option.
 * The default behavior for publishing attachments for the passing tests has been changed (see #1485). In the prior releases both the files attached to the test results (e.g. screenshots) and the test output were attached to the result. According to the new default, only file attachments are published for passing tests. The behavior can be controlled by the `publishTestResults/publishAttachmentsForPassingTests` setting. The setting `all` represents the previous default. *Note: this setting and the changes of defaults does not affect publishing failing tests.* (#1485)
 * The exit code of the command line tool for errors is not always `10` anymore, but in range between `10` and `19`. (#1478)
@@ -1150,7 +1171,7 @@ _Note: The release v3.3.9 has been revoked due to a release issue._
 
 * Show license info in "version" command. With the option `--bare`, only the version number is displayed. (See [version](reference/command-line-reference/version-command.md) command.) (#462)
 * Show custom value for empty "expected result" using `synchronization/format/emptyExpectedResultValue` setting. (See [format](reference/configuration/configuration-synchronization/configuration-synchronization-format.md) settings.) (#456)
-* Allow specifying additional labels for work item links in tags, separated by a semicolon, like `@bug:456:argument_error_for_empty_input`. (See [Linking Work Items using tags](features/common-synchronization-features/linking-work-items-with-tags.md#work-item-tags).) (#460)
+* Allow specifying additional labels for work item links in tags, separated by a semicolon, like `@bug:456:argument_error_for_empty_input`. (See [Linking Work Items using tags](features/common-synchronization-features/linking-work-items-with-tags.md#the-work-item-tags).) (#460)
 
 ### Bug fixes
 
@@ -1163,7 +1184,7 @@ _Note: The release v3.3.9 has been revoked due to a release issue._
 ### Bug fixes
 
 * Fix: Test statistics are not displayed on stage summary for staged builds (#448)
-* Fix: Published tests are not displayed in the "Tests" tab of the build result (see [Use SpecSync from build or release pipeline](important-concepts/synchronizing-test-cases-from-build.md#publishing-test-results-from-build-or-release-pipeline) for details) (#453)
+* Fix: Published tests are not displayed in the "Tests" tab of the build result (see [Use SpecSync from build or release pipeline](important-concepts/synchronizing-test-cases-from-build.md#publishing-test-results-from-a-pipeline) for details) (#453)
 
 ## v3.2.3 - 2021/04/29
 

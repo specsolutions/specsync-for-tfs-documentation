@@ -133,7 +133,7 @@ Enables setting default values to test case fields. Useful for custom Azure DevO
 | `fieldDefaults/enabled` | Enables the customization. | `false`   |
 | `fieldDefaults/defaultValues` | A list of key-value pair, where the key is the canonical name of the field to be updated (e.g. `System.Description`) and the value is the default value to be used when the test case is created. | mandatory |
 
-The `fieldDefaults` customization setting is a shortcut for configuring the [`synchronization/fieldUpdates` section](configuration-synchronization-fieldupdates.md). The example above is equivalent to the following `fieldUpdates` setting:
+The `fieldDefaults` customization setting is a shortcut for configuring the [`synchronization/fieldUpdates` section](configuration-synchronization/configuration-synchronization-fieldupdates.md). The example above is equivalent to the following `fieldUpdates` setting:
 
 ```javascript
 {
@@ -161,7 +161,7 @@ Enables updating test case fields that are normally not changed by SpecSync. See
 | `customFieldUpdates/enabled` | Enables the customization. | `false`   |
 | `customFieldUpdates/updates` | A list of key-value pair, where the key is the canonical name of the field to be updated (e.g. `System.Description`) and the value is the template to be used to update the field. The template can contain placeholders listed in the [reference](../../reference/configuration/configuration-synchronization/configuration-synchronization-fieldupdates.md#update-placeholders). | mandatory |
 
-The `customFieldUpdates` customization setting is a shortcut for configuring the [`synchronization/fieldUpdates` section](configuration-synchronization-fieldupdates.md). The example above is equivalent to the following `fieldUpdates` setting:
+The `customFieldUpdates` customization setting is a shortcut for configuring the [`synchronization/fieldUpdates` section](configuration-synchronization/configuration-synchronization-fieldupdates.md). The example above is equivalent to the following `fieldUpdates` setting:
 
 ```javascript
 {

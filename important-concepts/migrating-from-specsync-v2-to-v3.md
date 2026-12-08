@@ -8,7 +8,7 @@ SpecSync for Azure DevOps v3.0 has introduced a couple of useful improvements bu
 
 The new version uses a newer Azure DevOps API and it also supports .NET Core. Because of the platform improvements the invocation of the synchronization tool has been changed.
 
-You can find a complete list of improvements in the [Changelog](../changelog.md#v-3-0-0-2020-07-24).
+You can find a complete list of improvements in the [Changelog](../changelog.md#v3.0.0-2020-07-24).
 
 To perform the version upgrade, please follow the steps below.
 

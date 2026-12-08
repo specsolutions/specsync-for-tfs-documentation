@@ -46,6 +46,10 @@ Currently all official SpecSync Docker images are Linux-based \(`linux/amd64`\).
 Docker caches images locally, therefore if you use a floating SpecSync image tag \(see below\), Docker might use an outdated version. You can ensure the latest version by invoking the `docker pull <IMAGE>:<TAG>` command.
 {% endhint %}
 
+{% hint style="info" %}
+To use exactly the image of a specific release, you can also refer to the image by its digest, which is published on the [Downloads](../downloads.md) page. See [Verify the downloaded packages](verifying-downloads.md#docker-image) for details.
+{% endhint %}
+
 | Tag type | Floating | Example | Description |
 | :--- | :--- | :--- | :--- |
 | Latest released version | yes | latest | Points to the latest released SpecSync version image. In a case of a new major release using the latest tag might cause breakages, therefore it is recommended to use this for evaluation and experimenting only. |

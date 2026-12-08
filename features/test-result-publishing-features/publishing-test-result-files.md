@@ -225,7 +225,7 @@ dotnet specsync publish-test-results -r bddresults-chrome.trx --testConfiguratio
 
 ### SpecFlow (.NET Framework, VSTest)
 
-The following example shows how to run .NET Framework SpecFlow tests using the `vstest.console` command and publish the test result file (`bddtestresults.trx`) to the default `Windows 10` Test Configuration. The runner saves the test result file to the `TestResults` folder by default. (.NET Framework tests can also be executed using the `dotnet test` command, see [above](publishing-test-result-files.md#specflow-net-core).)&#x20;
+The following example shows how to run .NET Framework SpecFlow tests using the `vstest.console` command and publish the test result file (`bddtestresults.trx`) to the default `Windows 10` Test Configuration. The runner saves the test result file to the `TestResults` folder by default. (.NET Framework tests can also be executed using the `dotnet test` command, see [above](publishing-test-result-files.md#specflow-.net-core).)&#x20;
 
 The Test Suite in this case is the Test Suite that the scenarios are synchronized to (`BDD Scenarios`). In this example we use the [SpecSync .NET Console App](../../installation/dotnet-console.md) to invoke the command, but the same would work with the other [installation options](../../installation/) too.
 

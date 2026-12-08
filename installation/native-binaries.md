@@ -10,7 +10,7 @@ The precompiled binaries work with most Linux distributions and macOS versions. 
 
 ### Step 1: Download and extract files
 
-The SpecSync native binaries can be downloaded directly as a zip file from our website. The download URLs can be found on the [Downloads](../downloads.md) page.
+The SpecSync native binaries can be downloaded directly as a zip file from our website. The download URLs can be found on the [Downloads](../downloads.md) page. See [Verify the downloaded packages](verifying-downloads.md#native-binaries-for-linux-and-macos) for how to check the downloaded file with its published checksum.
 
 ### Step 2: Check/set executable permissions
 
