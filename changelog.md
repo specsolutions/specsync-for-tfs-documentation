@@ -8,7 +8,7 @@ The [How to upgrade to a newer version of SpecSync](important-concepts/how-to-up
 For planned features in future releases please check the [Release Model and Roadmap](roadmap.md) page.
 {% endhint %}
 
-## v5.7.0 - unreleased
+## v5.7.0 - 2026/12/08
 
 ### Improvements
 
