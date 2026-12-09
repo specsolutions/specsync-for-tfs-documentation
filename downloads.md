@@ -28,10 +28,21 @@ Docker image `specsolutions/specsync:5.7.0`, digest `sha256:7246fc7e09e80222919c
 
 ## v3.4
 
-* Windows: [SpecSync.AzureDevOps.Console.3.4.35.zip](https://content.specsolutions.eu/specsync/release/SpecSync.AzureDevOps.Console.3.4.35.zip)
-* Linux: [SpecSync.AzureDevOps.3.4.35-linux-x64.zip](https://content.specsolutions.eu/specsync/release/SpecSync.AzureDevOps.3.4.35-linux-x64.zip)
-* OSX: [SpecSync.AzureDevOps.3.4.35-osx-x64.zip](https://content.specsolutions.eu/specsync/release/SpecSync.AzureDevOps.3.4.35-osx-x64.zip)
-* Any platform (.NET Core 3.1, .NET 6, 7, 8, 9 or .NET 10 SDK required): [SpecSync.AzureDevOps.3.4.35.zip](https://content.specsolutions.eu/specsync/release/SpecSync.AzureDevOps.3.4.35.zip)
+* Windows: [SpecSync.AzureDevOps.Console.3.4.36.zip](https://content.specsolutions.eu/specsync/release/SpecSync.AzureDevOps.Console.3.4.36.zip)
+* Linux: [SpecSync.AzureDevOps.3.4.36-linux-x64.zip](https://content.specsolutions.eu/specsync/release/SpecSync.AzureDevOps.3.4.36-linux-x64.zip)
+* OSX: [SpecSync.AzureDevOps.3.4.36-osx-x64.zip](https://content.specsolutions.eu/specsync/release/SpecSync.AzureDevOps.3.4.36-osx-x64.zip)
+* Any platform (.NET Core 3.1, .NET 6, 7, 8, 9 or .NET 10 SDK required): [SpecSync.AzureDevOps.3.4.36.zip](https://content.specsolutions.eu/specsync/release/SpecSync.AzureDevOps.3.4.36.zip)
+
+SHA-256 checksums of v3.4.36 (`SHA256SUMS` format):
+
+```text
+15f6a38e797653b6d77088bf8cf152e3b0d88e5a4777d7b9aaa45173fa37d9b2  SpecSync.AzureDevOps.3.4.36-linux-x64.zip
+e547485098c23a6cab50842c165757f8ecb1b878044fb95ae213eeca29c779be  SpecSync.AzureDevOps.3.4.36-osx-x64.zip
+9b9204c5030978f5e9047da97169d00a4f4534dcb18b28885070741434370b15  SpecSync.AzureDevOps.3.4.36.zip
+95bbafc375354c7d6076c3ba77197a89b9a6ed555b7307f6b81285bd17545acd  SpecSync.AzureDevOps.Console.3.4.36.zip
+```
+
+Docker image `specsolutions/specsync:3.4.36`, digest `sha256:c0b85d7b95743764f6599b83b6184ddd62faa534f9798e22dbe57d5a1504cf78`. Pull it by digest: `docker pull specsolutions/specsync@sha256:c0b85d7b95743764f6599b83b6184ddd62faa534f9798e22dbe57d5a1504cf78`
 
 ## v3.3
 

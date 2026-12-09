@@ -277,6 +277,25 @@ The main changes are:
   * Offer 'tag' as remote scope for Jira, use it as default for init (#1281)
   * Plugins: Make TestRunTestResult.ExecutionId public (#1609)
 
+## v3.4.36 - 2026/12/09
+
+### Improvements
+
+* SpecSync Feed: the feed has been improved so that it can show important security-related announcements securely. The info and hint messages of the feed can now be hidden with the new `toolSettings/feedMessages` setting. See [SpecSync Feed](features/general-features/specsync-feed.md) for details. (#1971)
+* Every released package contains a Software Bill of Materials (SBOM) in CycloneDX format (`specsync.cdx.json`). The Docker image also contains the SBOM of its operating system packages (`/specsync/os.cdx.json`). See [Security](contact/security.md#software-bill-of-materials-sbom) for details. (#1970)
+* The SHA-256 checksums of the direct download packages and the digest of the Docker image are published on the [Downloads](downloads.md) page, so that the downloaded files can be verified. (#1966)
+* The direct download packages (.zip files) contain signed binaries. (#1964)
+* Disable DTD processing when loading test result files to improve security (#1958)
+* Update dependencies that have known security vulnerabilities (#1950)
+* The SpecFlow plugins for the "Test Suite based execution with Scenario Outline wrappers" automation strategy are not released anymore, because SpecFlow is out of support. The previously released plugin versions remain available on NuGet.org. We recommend migrating to Reqnroll and using the [Reqnroll plugin](installation/setup-and-configure.md#package-to-be-used-for-reqnroll). (#1972)
+* Various stability and maintainability improvements (#1948, #1951, #1954, #1955, #1956, #1963, #1967, #1974, #1977)
+
+### Bug fixes
+
+* Fix: Unnecessary updates might happen for parametrized tests when using `--force` (#1937)
+* Fix: Error reports are sent even with `disableStats` set (#1982)
+* Fix: SpecSync.PluginDependency.CSharpSource: File-scoped namespace declarations are not recognized (#1930)
+
 ## v3.4.35 - 2026/07/27
 
 ### Improvements
