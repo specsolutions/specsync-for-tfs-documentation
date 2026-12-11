@@ -12,12 +12,21 @@ This page describes how SpecSync is built and delivered with security in mind, w
 
 ## Supported versions
 
-We maintain the current and the previous product lines with patch releases, which include security fixes:
+We provide security updates for SpecSync for at least 3 years after the latest feature release, that is, the latest release whose changelog lists new features or improvements. Each feature release extends the support period.
+
+| | |
+| --- | --- |
+| Latest feature release | v5.7.0 (8 December 2026) |
+| End of the support period | December 2029 |
+
+Security issues are fixed in new releases. With a valid subscription, or with the Free edition, you can upgrade to any new release, including feature releases, at no additional cost.
+
+During the support period we fix security issues in the current product line, and we also maintain the previous product line with patch releases:
 
 | Product line | Security fixes |
 | --- | --- |
-| v5 | Yes |
-| v3.4 | Yes |
+| v5 (current) | Yes |
+| v3.4 (previous) | Yes |
 | Earlier versions | No; please upgrade |
 
 Please always use the latest patch release of your product line. Patch releases never contain breaking changes. See [How to upgrade to a newer version of SpecSync](../important-concepts/how-to-upgrade-specsync.md).
