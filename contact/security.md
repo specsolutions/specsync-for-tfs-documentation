@@ -5,7 +5,7 @@ This page describes how SpecSync is built and delivered with security in mind, h
 ## How SpecSync works
 
 * **Installed software, not a service.** SpecSync is a command-line tool that runs on your own machines: developer computers, build servers, CI pipelines or containers.
-* **Your data stays with you.** SpecSync connects directly to your own Azure DevOps, over HTTPS if you configure an `https://` server URL. No Spec Solutions server is involved in the synchronization, and the scenarios, test cases, test results and work items it synchronizes, and the credentials it uses, are never sent to us.
+* **Your data stays with you.** SpecSync connects directly to your own Azure DevOps. No Spec Solutions server is involved in the synchronization, and the scenarios, test cases, test results and work items it synchronizes, and the credentials it uses, are never sent to us.
 * **Works without Internet access,** for example when Azure DevOps Server runs on the same secured network. If our licensing service, the usage statistics or the in-product notices cannot be reached, SpecSync continues without them.
 * **Standard cryptography only:** SpecSync uses the TLS implementation of the .NET platform.
 * **Signed releases:** the packages are built, signed and published by a protected release pipeline, never from a developer's computer. The code-signing key is kept in a hardware security module. See [Verifying the packages](#verifying-the-packages).
