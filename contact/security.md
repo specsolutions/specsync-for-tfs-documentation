@@ -21,7 +21,7 @@ We provide security updates for SpecSync for at least 3 years after the latest f
 
 Security issues are fixed in new releases. With a valid subscription, or with the Free edition, you can upgrade to any new release, including feature releases, at no additional cost.
 
-During the support period we fix security issues in the current product line, and we also maintain the previous product line with patch releases:
+During the support period we fix security issues in the current product line, and we also maintain the previous product line with update releases:
 
 | Product line | Security fixes |
 | --- | --- |
@@ -29,7 +29,7 @@ During the support period we fix security issues in the current product line, an
 | v3.4 (previous) | Yes |
 | Earlier versions | No; please upgrade |
 
-Please always use the latest patch release of your product line. Patch releases never contain breaking changes. See [How to upgrade to a newer version of SpecSync](../important-concepts/how-to-upgrade-specsync.md).
+Please always use the latest update release of your product line. Update releases never contain breaking changes. See [How to upgrade to a newer version of SpecSync](../important-concepts/how-to-upgrade-specsync.md).
 
 ## Reporting a vulnerability
 
