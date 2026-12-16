@@ -108,7 +108,27 @@ The Service Level Agreement (SLA) for the support services for SpecSync for Azur
 
 ## EULA
 
-The End User License Agreement (EULA) can be downloaded [here](https://content.specsolutions.eu/specsync/EULA-SpecSync.pdf).
+The End-User License Agreement (EULA) that is included in your SpecSync package (`EULA.md`) applies to the release you use. The versions can also be downloaded here:
+
+| SpecSync release | EULA |
+| --- | --- |
+| Releases published from 1 January 2027 (from v5.8.0 and v3.4.37) | [Version 3.0](https://content.specsolutions.eu/specsync/EULA-SpecSync-20270101.pdf) |
+| v5.5.0 to v5.7.0 | [Version of 11 February 2025](https://content.specsolutions.eu/specsync/EULA-SpecSync-20250211.pdf) |
+| Earlier releases | See the `EULA.md` file in the package |
+
+### What has changed in version 3.0 of the EULA
+
+The main motivation for the new version was to prepare for the EU Cyber Resilience Act.
+
+* **Security updates:** we provide security updates as part of new releases, at no additional cost, during the support period published on the [Security](contact/security.md#supported-versions) page. If you update during your subscription only to get a security fix, the EULA of the newer release does not reduce your rights.
+* **In-product notices:** the EULA now describes the [SpecSync Feed](features/general-features/specsync-feed.md), which SpecSync may download to show security advisories and other notices.
+* **Usage verification:** the EULA describes the existing usage verification more precisely. The details are in the [Privacy Notice for SpecSync](https://content.specsolutions.eu/specsync/SpecSync-Privacy-Notice.pdf).
+* **Code from support:** code that we send you as part of our support is covered by the EULA, unless it has its own license or we state otherwise in writing.
+* **Plugins:** our security obligations for the open-source plugins cover the signed plugin packages that we publish on nuget.org.
+* **Warranty and liability:** the disclaimers name the exceptions that the law requires, for example for personal injury and product liability.
+* **Governing law:** the EULA states explicitly that it is governed by Hungarian law.
+
+### Third-party licenses
 
 SpecSync for Azure DevOps uses 3rd party software libraries, please find their licenses at [http://speclink.me/specsync3rdpartylic](http://speclink.me/specsync3rdpartylic).
 
