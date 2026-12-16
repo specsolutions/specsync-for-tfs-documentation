@@ -106,7 +106,7 @@ To create a personal access token, you have to follow the following steps:
 2. On the upper right corner, click on your name and select "Security".
 3. Switch to the "Personal access tokens" tab inside the "Security" group.
 4. Click on "New Token" to create a new personal access token for synchronization.
-5. Specify a description (e.g. "SpecSync"), select an expiration and select "Full access" as authorized scopes or select at least the scopes listed below in section [Authorization scopes required for Personal Access Tokens](server-authentication-options.md#authorization-scopes-required-for-personal-access-tokens).
+5. Specify a description (e.g. "SpecSync"), select an expiration and select the scopes listed below in section [Authorization scopes required for Personal Access Tokens](server-authentication-options.md#authorization-scopes-required-for-personal-access-tokens). We do not recommend selecting "Full access", because SpecSync does not need it.
 6. Click on "Create" and save the generated token.
 
 Once you have created your token, you can use it as _user_ for the synchronization.
