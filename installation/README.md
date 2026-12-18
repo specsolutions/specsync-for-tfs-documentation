@@ -13,7 +13,7 @@ SpecSync for Azure DevOps can be installed in different ways depending on the pr
 | [Native binaries for Linux or macOS](native-binaries.md) (Download) | Linux, macOS | - | Larger package (\~35MB) |
 | [Official SpecSync Docker image](docker-image.md) (Docker Hub) | Windows, Linux, macOS | Docker (Linux containers) | Ready-to-run images that require no installation |
 
-{% embed url="https://youtu.be/czUI-geOYmY" %}
+{% embed url="https://youtu.be/QDlIpg-Et-E" %}
 Video tutorial about installing SpecSync as a .NET tool
 {% endembed %}
 
